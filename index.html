@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Nazrana - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <img src="logo dream nazrana.png" alt="" width="100px" height="100px">
+  <h3 class="head1">Welcome To</h3>
+  <h2 class="head2">Dream Nazrana</h2>
+  <p class="para1">Log in to continue your fashion journey with us.</p>
+
+  <button class="emailbtn">Create account</button>
+
+  <form onsubmit="login(event)">
+    <input type="email" id="email" placeholder="Email address" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <span class="eye" onclick="togglePass()">👁️</span>
+    <button type="submit" class="signbtn">Sign in</button>
+  </form>
+
+  <script>
+
+    function togglePass(){
+        var x =
+        document.getElementById("password");
+        if(x.type === "password"){
+            x.type = "text";
+        } else {
+            x.type = "passsword";
+        }
+    }
+
+
+
+
+
+
+    function login(event) {
+      event.preventDefault();
+
+      let email = document.getElementById("email").value;
+      let password = document.getElementById("password").value;
+
+      let savedEmail = localStorage.getItem("userEmail");
+      let savedPassword = localStorage.getItem("userPassword");
+
+      // Agar koi pehle user nahi bana, to naya user create karo
+      if (!savedEmail && !savedPassword) {
+        localStorage.setItem("userEmail", email);
+        localStorage.setItem("userPassword", password);
+        localStorage.setItem("loggedIn", "true");
+        alert("Signup successful! Welcome " + email);
+        window.location.href = "home.html";
+
+      // Agar email aur password match karte hain
+      } else if (email === savedEmail && password === savedPassword) {
+        localStorage.setItem("loggedIn", "true");
+        alert("Login successful!");
+        window.location.href = "home.html";
+
+      } else {
+        alert("Wrong email or password!");
+      }
+    }
+  </script>
+
+<script src="app.js"></script>
+</body>
+</html>

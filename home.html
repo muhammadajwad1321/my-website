@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Nazrana - Home</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body{
+         background: linear-gradient(135deg , gray , beige); 
+    }
+  </style>
+</head>
+<body>
+
+  <script>
+    // Agar user login nahi hai to wapas index.html pe bhejo
+    if (localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+
+<nav class="navbar">
+   <div class="logo1">
+<img src="logo dream nazrana.png" alt="" width="80px" height="80px">
+   </div>
+    <input type="text" placeholder="Search In Box" width="100px" height="20px" class="input1">
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links">
+        <div class="anchor">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Cart</a></li>
+    </div>
+        <button id="logoutbtn" class="logout">Log Out</button>
+        
+    </ul>
+</nav>
+
+  
+
+
+
+
+
+  <script>
+    function logout() {
+      localStorage.removeItem("loggedIn");
+      alert("You have been logged out successfully!");
+      window.location.href = "index.html";
+    }
+
+    document.getElementById("logoutbtn").addEventListener("click", logout);
+  </script>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: rgb(20, 1, 1);
+}
+img{
+    display: block;
+    margin: 50px auto;
+    border-radius: 90px;
+    box-shadow: 2px 2px 40px rgb(231, 231, 163);
+    border: 2px solid black;
+}
+.head1{
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.head2{
+    text-align: center;
+    padding-top: 10px;
+    font-size: 35px;
+    background: linear-gradient(to top , orange, red , yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+.para1{
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    word-spacing: 3px;
+}
+.emailbtn{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    border: 1px solid black;
+    width: 160px;
+    padding: 8px;
+    border-radius: 10px;
+    color: white;
+    background-color: green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+input{
+    display: block;
+    margin:20px auto;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 390px;
+    border: 5px solid black;
+    cursor: pointer;
+}
+
+.eye{
+    position: absolute;
+    right: 435px;
+    top: 463px;
+    cursor: pointer;
+    border: 2px solid grey;
+    border-radius: 50px;
+    background-color: grey;
+    font-size: 10px;
+}
+.signbtn{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    border: 1px solid black;
+    width: 160px;
+    padding: 8px;
+    border-radius: 10px;
+    color: black;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.signbtn:hover{
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.logout{
+   padding: 8px 15px;
+   background-color: #e50914;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   align-items: center;
+   
+   
+   
+}
+.logout:hover{
+    background-color: darkred;
+}
+
+
+
+
+/* Homepage navbar styling */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Poppins", sans-serif; */
+  }
+  
+  /* Body Background */
+  body {
+    /* background: linear-gradient(to left, rgb(3, 0, 0), rgb(75, 240, 240), black); */
+    color: black;
+    height: 100vh;
+  }
+  
+  /* Navbar Style */
+  .navbar {
+    background: black;
+    color: white;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    position: fixed;
+    width: 100%;
+    height: 100px;
+
+    
+  }
+  .logo1 {
+    margin-left: 30px;
+  }
+  .input1:hover{
+    background-color: white;
+    box-shadow: 1px white;
+    color: black;
+  }
+.anchor{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+  
+  /* Logo */
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  .input1{
+    border-radius: 20px;
+    border: 1px solid white;
+  }
+  
+  /* Links */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    position: relative;
+  }
+  
+  /* Hover underline animation */
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffcc00;
+    transition: width 0.3s;
+  }
+  
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  /* 🔹 Menu icon hidden by default */
+  .menu-icon {
+    display: none;   /* <-- important line */
+    font-size: 28px;
+    cursor: pointer;
+  }
+  
+  /* ---------- Responsive Styles ---------- */
+  @media (max-width: 768px) {
+    .menu-icon {
+      display: block; /* 👈 Only show on mobile */
+    }
+  
+    .nav-links {
+      position: absolute;
+      top: 65px;
+      right: 0;
+      background-color: rgba(0, 0, 0, 0.9);
+      width: 100%;
+      height: 0;
+      overflow: hidden;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      transition: height 0.4s ease;
+    }
+  
+    .nav-links.active {
+      height: 200px;
+    }
+  }
+  
